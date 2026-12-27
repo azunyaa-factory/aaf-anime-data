@@ -62,7 +62,7 @@ jobs:
       issues: write
     steps:
       - run: >
-          gh issue create --repo "$GITHUB_REPOSITORY" --assignee "$GITHUB_REPOSITORY_OWNER"
+          gh issue create --repo "$GITHUB_REPOSITORY" --assignee azucatoku
           --title "애니 목록 자동 갱신 실패 ($(date -u +%F))"
           --body "목록은 실패하기 전 그대로입니다. 실행 기록: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
         env:

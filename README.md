@@ -15,7 +15,7 @@ Python만 있으면 됩니다. API 키도, 로그인도 필요 없습니다.
 | 매달 새로 방영을 시작한 작품을 자동으로 넣습니다 | 원자료에서 바뀐 제목과 날짜를 확인 없이 고치지 않습니다 |
 | 작품과 시리즈의 번호를 계속 유지합니다 | 포스터와 이미지는 담지 않습니다 |
 
-> 포스터는 [A.A.F Anime Visuals](https://github.com/azucatoku/aaf-anime-visuals)가 이 목록을 읽어 찾아 줍니다.
+> 포스터는 [A.A.F Anime Visuals](https://github.com/azunyaa-factory/aaf-anime-visuals)가 이 목록을 읽어 찾아 줍니다.
 
 ## 준비물
 
@@ -29,7 +29,7 @@ Python만 있으면 됩니다. API 키도, 로그인도 필요 없습니다.
 저장소를 받습니다.
 
 ```sh
-git clone https://github.com/azucatoku/aaf-anime-data.git
+git clone https://github.com/azunyaa-factory/aaf-anime-data.git
 cd aaf-anime-data
 ```
 
@@ -52,7 +52,7 @@ codex mcp add aaf-anime -- python "C:\폴더\aaf-anime-data\aaf.py" mcp
 
 웹을 읽을 수 있는 AI에게 [안내문 한 파일](AI.md)을 주세요.
 
-> https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/AI.md 를 읽고 2023년 ‘장송의 프리렌’ TV판의 제목, 제작사, 공개일을 근거와 함께 알려 줘.
+> https://raw.githubusercontent.com/azunyaa-factory/aaf-anime-data/main/AI.md 를 읽고 2023년 ‘장송의 프리렌’ TV판의 제목, 제작사, 공개일을 근거와 함께 알려 줘.
 
 </details>
 
@@ -65,7 +65,7 @@ python aaf.py series 내청코 --all
 python aaf.py brief AN-0681a4ed1eab16e3d3
 ```
 
-`brief`는 글에 쓸 이름과 날짜를 근거 링크, 더 확인할 점과 함께 보여 줍니다. 표로 보려면 [전체 CSV](https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main/data/catalog.csv)를 받으세요.
+`brief`는 글에 쓸 이름과 날짜를 근거 링크, 더 확인할 점과 함께 보여 줍니다. 표로 보려면 [전체 CSV](https://raw.githubusercontent.com/azunyaa-factory/aaf-anime-data/main/data/catalog.csv)를 받으세요.
 
 ## 새 작품 추가
 

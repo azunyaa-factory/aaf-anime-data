@@ -11,7 +11,7 @@ SOURCE=ROOT/'data/source.jsonl'
 SERIES=ROOT/'data/series-ids.tsv'
 BG=ROOT/'bangumi'
 REPO='https://github.com/bangumi-data/bangumi-data'
-RAW='https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main'
+RAW='https://raw.githubusercontent.com/azunyaa-factory/aaf-anime-data/main'
 FORMAT={'tv':'TVA','web':'ONA','movie':'극장판','ova':'OVA'}
 JST=timezone(timedelta(hours=9))
 def read(path):return json.loads(path.read_bytes())

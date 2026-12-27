@@ -13,12 +13,12 @@ It needs Python 3.11 or later. There is no API key and no sign-in.
 | Finds works by Korean, original or English title | Give plots, ratings or reviews |
 | Grades every name: A official, B institution, C common usage | Fill gaps with guesses |
 | Adds works that started airing, every month | Apply upstream title or date changes unchecked |
-| Keeps work and series IDs working | Include posters. See [A.A.F Anime Visuals](https://github.com/azucatoku/aaf-anime-visuals) |
+| Keeps work and series IDs working | Include posters. See [A.A.F Anime Visuals](https://github.com/azunyaa-factory/aaf-anime-visuals) |
 
 ## Use
 
 ```sh
-git clone https://github.com/azucatoku/aaf-anime-data.git
+git clone https://github.com/azunyaa-factory/aaf-anime-data.git
 cd aaf-anime-data
 python aaf.py search "Frieren"
 python aaf.py search --quarter 2025Q4 --format TVA --all

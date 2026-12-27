@@ -1646,7 +1646,7 @@
       "resumed": 1
     }
   },
-  "raw": "https://raw.githubusercontent.com/azucatoku/aaf-anime-data/main",
+  "raw": "https://raw.githubusercontent.com/azunyaa-factory/aaf-anime-data/main",
   "rows": 16021,
   "schema": "2.8",
   "series_index": "index/series/{first_2_hex_after_AS-}.json",
